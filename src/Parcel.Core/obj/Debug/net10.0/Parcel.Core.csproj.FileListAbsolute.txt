@@ -1,0 +1,11 @@
+/home/alpaca/source/parcel/src/Parcel.Core/bin/Debug/net10.0/Parcel.Core.deps.json
+/home/alpaca/source/parcel/src/Parcel.Core/bin/Debug/net10.0/Parcel.Core.dll
+/home/alpaca/source/parcel/src/Parcel.Core/bin/Debug/net10.0/Parcel.Core.pdb
+/home/alpaca/source/parcel/src/Parcel.Core/obj/Debug/net10.0/Parcel.Core.GeneratedMSBuildEditorConfig.editorconfig
+/home/alpaca/source/parcel/src/Parcel.Core/obj/Debug/net10.0/Parcel.Core.AssemblyInfoInputs.cache
+/home/alpaca/source/parcel/src/Parcel.Core/obj/Debug/net10.0/Parcel.Core.AssemblyInfo.cs
+/home/alpaca/source/parcel/src/Parcel.Core/obj/Debug/net10.0/Parcel.Core.csproj.CoreCompileInputs.cache
+/home/alpaca/source/parcel/src/Parcel.Core/obj/Debug/net10.0/Parcel.Core.dll
+/home/alpaca/source/parcel/src/Parcel.Core/obj/Debug/net10.0/refint/Parcel.Core.dll
+/home/alpaca/source/parcel/src/Parcel.Core/obj/Debug/net10.0/Parcel.Core.pdb
+/home/alpaca/source/parcel/src/Parcel.Core/obj/Debug/net10.0/ref/Parcel.Core.dll

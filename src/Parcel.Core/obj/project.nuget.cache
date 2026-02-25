@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "YZHdbSlpI0I=",
+  "success": true,
+  "projectFilePath": "/home/alpaca/source/parcel/src/Parcel.Core/Parcel.Core.csproj",
+  "expectedPackageFiles": [
+    "/home/alpaca/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.0/microsoft.aspnetcore.app.ref.10.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

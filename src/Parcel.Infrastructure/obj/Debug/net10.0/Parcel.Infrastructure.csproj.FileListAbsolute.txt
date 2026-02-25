@@ -1,0 +1,15 @@
+/home/alpaca/source/parcel/src/Parcel.Infrastructure/obj/Debug/net10.0/Parcel.Infrastructure.csproj.AssemblyReference.cache
+/home/alpaca/source/parcel/src/Parcel.Infrastructure/obj/Debug/net10.0/Parcel.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/alpaca/source/parcel/src/Parcel.Infrastructure/obj/Debug/net10.0/Parcel.Infrastructure.AssemblyInfoInputs.cache
+/home/alpaca/source/parcel/src/Parcel.Infrastructure/obj/Debug/net10.0/Parcel.Infrastructure.AssemblyInfo.cs
+/home/alpaca/source/parcel/src/Parcel.Infrastructure/obj/Debug/net10.0/Parcel.Infrastructure.csproj.CoreCompileInputs.cache
+/home/alpaca/source/parcel/src/Parcel.Infrastructure/bin/Debug/net10.0/Parcel.Infrastructure.deps.json
+/home/alpaca/source/parcel/src/Parcel.Infrastructure/bin/Debug/net10.0/Parcel.Infrastructure.dll
+/home/alpaca/source/parcel/src/Parcel.Infrastructure/bin/Debug/net10.0/Parcel.Infrastructure.pdb
+/home/alpaca/source/parcel/src/Parcel.Infrastructure/bin/Debug/net10.0/Parcel.Core.dll
+/home/alpaca/source/parcel/src/Parcel.Infrastructure/bin/Debug/net10.0/Parcel.Core.pdb
+/home/alpaca/source/parcel/src/Parcel.Infrastructure/obj/Debug/net10.0/Parcel.I.2B6026BB.Up2Date
+/home/alpaca/source/parcel/src/Parcel.Infrastructure/obj/Debug/net10.0/Parcel.Infrastructure.dll
+/home/alpaca/source/parcel/src/Parcel.Infrastructure/obj/Debug/net10.0/refint/Parcel.Infrastructure.dll
+/home/alpaca/source/parcel/src/Parcel.Infrastructure/obj/Debug/net10.0/Parcel.Infrastructure.pdb
+/home/alpaca/source/parcel/src/Parcel.Infrastructure/obj/Debug/net10.0/ref/Parcel.Infrastructure.dll

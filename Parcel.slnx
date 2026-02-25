@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Parcel.Application/Parcel.Application.csproj" />
+    <Project Path="src/Parcel.Console/Parcel.Console.csproj" />
+    <Project Path="src/Parcel.Core/Parcel.Core.csproj" />
+    <Project Path="src/Parcel.Infrastructure/Parcel.Infrastructure.csproj" />
+  </Folder>
+</Solution>
